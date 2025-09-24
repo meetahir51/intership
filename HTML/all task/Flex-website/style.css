@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.bg-color {
+    background-color: #F9E0AE;
+}
+
+.main-container-width {
+    width: 1100px;
+    margin: auto;
+}
+
+.nav-link {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.learning-web-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.learning-web-links a {
+    text-decoration: none;
+    color: black;
+}
+
+
+.contct-for {
+    width: 80px;
+    height: 20px;
+    padding: auto;
+    left: 100px;
+    border-radius: 10px;
+    background: #C24914;
+    text-align: center;
+}
+
+
+.learning {
+
+    display: flex;
+    align-items: center;
+    /* justify-content: ; */
+
+}
+
+.image-two {
+    width: 50%;
+}
+
+.button-click {
+
+    width: 130px;
+    height: 30px;
+    padding: auto;
+    border-radius: 10px;
+    background-color: #682C0E;
+    color: white;
+    text-align: center;
+}
+
+.learning-class2 {
+    width: 50%;
+}
+
+.image-one {
+    width: 50%;
+}
+
+.Welcome-class {
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+
+
+    /* justify-content: space-between; */
+}
+
+.online-centers {
+    width: 50%;
+
+}
+
+.the-box {
+
+    font-size: large;
+}
+
+.box1 {
+    margin-top: 5px;
+}
+
+.class-learning {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+    margin-top: 50px;
+
+}
+
+.learning-class2 {
+    line-height: 1.50;
+
+}
+.Contct-box{
+    margin: 70px;
+
+}
+.sap-box{
+    background-color: #F9E0AE;
+    align-items: center;
+    justify-content: space-around;
+    justify-items: center;
+    display: flex;
+    padding: 10px;
+    max-height: fit-content;
+
+    
+
+}
+.name-box1{
+    background-color: white;
+    text-align: center;
+    width: 150px;
+    padding: 5px;
+}
+.name-box2{
+    background-color: white;
+    text-align: center;
+    width: 150px;
+    padding: 5px;   
+}
+.name-box3{
+     width: 150px;
+    color: white;
+    padding: 5px;
+    background: #C24914;
+    text-align: center;
+}
+.last-box {
+    /* background-color: #F9E0AE; */
+     padding: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.main-box{
+    font-size: 40px;
+
+}
+.mini-box1{
+ display: flex;
+
+
+}
+.title-box{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.the-box1{
+    font-size: larger;
+    
+}
+.the-box9{
+    font-size: 30px;
+}
+.the-box-5{
+    margin-top: 7px
+}
+.main-container{
+    align-items: center;
+   
+}
+.the-box55{
+    margin-top: 5px;
+}
+.got-box
+{
+    background:#F9E0AE;
+    text-align: center;
+}

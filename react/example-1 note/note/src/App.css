@@ -1,0 +1,164 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+
+.for-e{
+  background-color: black;
+  color: rgb(255, 255, 255);
+  height: 653px;
+ padding-left: 0px;
+
+}
+
+.for{
+  background-color: black;
+  color: rgb(255, 255, 255);
+  
+ padding-left: 0px;
+padding: 2px;
+
+  
+  
+}
+.for-dark{
+
+  background-color: rgb(253, 249, 249);
+  color: rgb(41, 19, 19);
+  padding: 2px;
+
+  
+}
+.create{
+  font-size: 35px;
+  padding: 31px;
+}
+.titlenote{
+  font-size: 25px;
+margin-left: 65px;
+}
+.text{
+  height: 30px;
+  width: 60%;
+  margin-top: 3px;
+  
+ 
+}
+.Des{
+  font-size: 25px;
+  margin-left: 65px;
+  margin-top: 15px;
+}
+
+.arr{
+  height: 90px;
+  width: 60%;
+  margin-top: 3px;
+
+}
+.color{
+  font-size: 25px;
+  margin-left: 65px;
+  margin-top: 5px;
+}
+.forcolor{
+  margin-top: 5px;
+}
+.btn{
+ padding: 10px 20px;
+  margin-left: 65px;
+  margin-top: 9px;
+  border-radius: 5px;
+  color: white;
+  background-color: rgb(45, 90, 187);
+}
+.nextnote{
+  
+  margin-left: 50px;
+  font-size: 29px;
+  padding-top: 40px;
+  padding-bottom: 2px;
+}
+.fornotee{
+  margin-top: 25px;
+    margin-left: 65px;
+}
+.bold{
+  font-size: 25px;
+  font-weight: 900;
+
+}
+.boxes{
+   
+  margin-left: 60px;
+
+  
+  
+  border: 1px solid orangered;
+  width: 40%;
+  height: 110px;
+  border-radius: 3px;
+  font-size: 25px;
+  
+  
+}
+.edit-for{
+  height: px;
+  width: 45px;
+  margin-top: 11px;
+  margin-left: 12px;
+  
+  
+}
+.editicon{
+  font-size: 30px;
+  
+}
+.for-about{
+  text-align: center;
+  
+}
+.for-all{
+  margin-left: 45px;
+  font-size: 30px;
+}
+.for-note{
+  
+  background-color: #f5e79b;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+.for-fev{
+  margin-top: 25px;
+  padding-left: 45px;
+  font-size: 25px;
+}
+.for-easy{
+  margin-top: 25px;
+  padding-left: 44px;
+  font-size: 24px;
+}
+.goal{
+   margin-top: 20px;
+  padding-left: 44px;
+  font-size: 24px;
+
+}
+.f{
+  display: flex;
+  gap:50px;
+}
+.gameie{
+  display: flex;
+  justify-content: space-between;
+  padding:  20px;
+}
+.color-w{
+  text-decoration: none;
+  color: rgb(77, 152, 175);
+  font-size: 20px;
+}
+.top{
+  margin-top: 50px;
+}

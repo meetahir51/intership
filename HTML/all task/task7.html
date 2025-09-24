@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        * {
+            background-color: rgb(219, 113, 14);
+            margin-left: 30px;
+        }
+
+        input,
+        type {
+            background-color: white;
+
+        }
+
+        select,
+        value {
+            background-color: white;
+            width: 170px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+
+    <h4>Fill in this form to register</h4> <br>
+
+    <form>
+        <b>First Name<input type="text" placeholder="Enter your First Name"><br><br></b>
+        <b>Last Name<input type="text" placeholder="Enter your Last Name"><br><br></b>
+        <b>E-mail<input type="text" placeholder="Enter your E-mail"><br><br></b>
+        <b>Date of birth<input type="date" placeholder="dd-mm-yyyy"><br><br></b>
+        <b>Set Username<input type="text" placeholder="set Username"><br><br></b>
+        <b>Set password<input type="password" placeholder="password"><br><br></b>
+        <b>Gender</b><br>
+        <div><input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label></div>
+        <div>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">female</label>
+        </div>
+
+    <div>    <input type="radio" id="Others" name="gender" value="Others">
+        <label for="Others">Others</label></div>
+        <b>Course:</b>
+        <select name="course" id="course">
+            <option value="">Course</option>
+            <option value="bca">BCA</option>
+            <option value="bba">BBA</option>
+            <option value="bcom">B.Com</option>
+            <option value="ba">BA</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="register">
+
+    </form>
+</body>
+
+</html>

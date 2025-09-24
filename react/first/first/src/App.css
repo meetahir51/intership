@@ -1,0 +1,49 @@
+.main{
+  font-size: 50px;
+  text-align: center;
+}
+.bname-1{
+  text-align: center;
+  padding: 20px;
+  background-color: orangered;
+  margin: 10px;
+  color: white;
+ 
+}
+.bname-2{
+  text-align: center;
+  padding: 20px;
+  background-color: green;
+  margin: 10px;
+  color: white;
+ 
+}
+.bname-3{
+  text-align: center;
+  background-color: white;
+  padding: 20px;
+  margin: 10px;
+  border: 1px solid black;
+}
+.blue{
+  color: blue;
+  text-decoration: underline;
+}
+.black{
+  color: black;
+  font-weight: bold;
+}
+.bname-4{
+  text-align: center;
+  padding: 20px;
+  background-color: blue;
+  margin: 10px;
+  color: white;
+}
+.bname-5{
+ text-align: center;
+  padding: 20px;
+  background-color: rgb(243, 9, 48);
+  margin: 10px;
+  color: white;
+}

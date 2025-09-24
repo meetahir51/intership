@@ -1,0 +1,155 @@
+<html>
+    <head>
+        <style>
+            *{
+                background-color: rgb(59, 212, 212);
+                color: white;
+            
+            }
+            
+            
+            h2{
+                color: blue;
+                text-align: center;
+            }
+            input{
+                           background-color: rgb(253, 248, 248);
+                           color: black;
+                           border: 1px solid whitesmoke;
+                           margin: 4px;
+            }
+            textarea{
+                background-color: aliceblue;
+                color: black;
+            }
+            .button1{
+                text-align: center;
+            }
+            
+
+        </style>
+    </head>
+    <body>
+        <h2><u>Student Registration Form Using Table in HTML</u></h2>
+        <form>
+         <table>
+            <tr>
+                <td><label for="">Firstname</label></td>
+                <td><input type="text" placeholder="meet"> (Max 50 Charset Allowed)</td>
+            </tr>
+            <tr><td><label for="">Last name</label></td>
+            <td><input type="text" placeholder="yadav"> (Max 50 Charset Allowed)</td></tr>
+
+            <tr>
+                <td><label for="">Email ID</label></td>
+                <td><input type="text" placeholder="myadav@gmail.com"></td>
+            </tr>
+            
+            <tr>
+                <td><label for="">Moblie Number</label></td>
+                <td><input type="number" placeholder="7842xxxxxx"> (10 Digits Allowed)</td>
+            </tr>
+
+            <div class="divbox1">
+                <tr>
+                    <td><label for="gender">Gender</label></td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="Male" required> Male
+                        <input type="radio" id="female" name="gender" value="female" required> Female
+                    </td>
+                </tr>
+                </div>
+
+                <tr>
+                    <td><label for="">Date of Birth(DOB)</label></td>
+                    <td><input type="date" placeholder="dd-mm-yyyy"></td>
+                </tr>
+
+                <div >
+                <tr>
+                   <td><label for="address">Address:</label><br></td>
+                  <td><textarea id="address" name="address" rows="7" cols="50" placeholder=""></textarea></td>
+                </tr>
+                </div>
+
+                <tr>
+                    <td><label for="">city</label></td>
+                    <td><input type="text" placeholder="banglore"> (Max 50 Charset Allowed)</td>
+                </tr>
+
+                <tr>
+                    <td><label for="">pin code</label></td>
+                    <td><input type="number" placeholder="560068"> (Max 6 Numbers Allowed)</td>
+                </tr>
+                
+                <tr>
+                    <td><label for="">State</label></td>
+                    <td><input type="text" placeholder="karnataka"> (Max 50 Charset Allowed)</td>
+                </tr>
+
+                <tr>
+                    <td><label for="">Country</label></td>
+                    <td><input type="text" placeholder="india"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="">Hobbies</label></td>
+                    <td>
+                    <input type="checkbox" id="hobby1" name="Hobbies" value="Drawing"><label for="hobby1">Drawing</label>
+                    <input type="checkbox" id="hobby2" name="Hobbies" value="Singing"><label for="hobby2">Singing</label>
+                    <input type="checkbox" id="hobby3" name="Hobbies" value="Dansing"><label for="hobby3">Dansing</label>
+                    <input type="checkbox" id="hobby4" name="Hobbies" value="Sketching"><label for="hobby4">Sketching</label><br>
+                    <input type="checkbox" id="hobby5" name="Hobbies" value="other"><label for="hobby5">other</label>
+                    <input type="text" placeholder="Ex.Teaching"> (Max 50 Charset Allowed)
+                </td>
+                </tr>
+                
+                <tr>
+                    <td><label for="">Qualification</label></td>
+                    <td><br>
+                        <input type="checkbox"   id="Qualification1" name="Qualification" value="High School(10th)"><label for="Qualification1">High School(10th)</label><br>
+                        
+                        <input type="checkbox"   id="Qualification2" name="Qualification" value="Higher School(12th)"><label for="Qualification2">Higher School(12th)</label><br>
+
+                        <input type="checkbox"   id="Qualification3" name="Qualification" value="graduation(bachelors)"><label for="Qualification3">graduation(bachelors)</label><br>
+
+                        <input type="checkbox"   id="Qualification4" name="Qualification" value="post graduation"><label for="Qualification4">post graduation</label><br>
+
+                        <input type="checkbox"   id="Qualification5" name="Qualification" value="phd"><label for="Qualification5">phd</label>
+
+                    </td>
+                </tr>
+                    
+                <tr>
+                    <td><br><label for="">Courses<br>applied for</label></td>
+                    
+                    <td><br>
+                        <input type="checkbox" id="Courses applied for1" name="Courses applied for" value="BCA(bachelors of computer application)"><label for="Courses applied for1">BCA(bachelors of computer application)</label><br>
+
+                        <input type="checkbox" id="Courses applied for2" name="Courses applied for" value="B.com(bachelors of commerce)"><label for="Courses applied for2">B.com(bachelors of commerce)</label><br>
+
+                        <input type="checkbox" id="Courses applied for3" name="Courses applied for" value="B.sc(bachelors of science)"><label for="Courses applied for3">B.sc(bachelors of science)</label><br>
+
+                        <input type="checkbox" id="Courses applied for4" name="Courses applied for" value="BA(bachelors of Arts)"><label for="Courses applied for4">BA(bachelors of Arts)</label><br>
+
+                        <input type="checkbox" id="Courses applied for5" name="Courses applied for" value="MCA(Master of computer application)"><label for="Courses applied for5">MCA(Master of computer application)</label><br>
+
+                        <input type="checkbox" id="Courses applied for6" name="Courses applied for" value="M.com(Master of commerce)"><label for="Courses applied for6">M.com(Master of commerce)</label><br>
+
+                        <input type="checkbox" id="Courses applied for7" name="Courses applied for" value="M.sc(Master of science)"><label for="Courses applied for7">M.sc(Master of science)</label><br>
+
+                        <input type="checkbox" id="Courses applied for8" name="Courses applied for" value="MA(Master of Arts)"><label for="Courses applied for8">MA(Master of Arts)</label><br>
+
+                    </td>
+                </tr>
+
+                <tr class="button1">
+                    <td></td>
+                    <td><input type="submit" value="submit"></td>
+                    <td><input type="reset" value="reset"></td>
+                </tr>
+         </table>
+
+     </form>
+    </body>
+</html>
